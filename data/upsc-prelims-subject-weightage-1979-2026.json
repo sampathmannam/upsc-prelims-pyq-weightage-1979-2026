@@ -1,0 +1,948 @@
+{
+  "title": "UPSC Prelims Subject-Wise PYQ Weightage & Era Trends (1979-2026)",
+  "source": "PYQ Helix",
+  "url": "https://pyqhelix.com/analysis/subject-weightage",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "generatedAt": "2026-12-03T19:58:02.436481+00:00",
+  "totalQuestions": 8925,
+  "cseQuestions": 5505,
+  "yearSpan": {
+    "min": 1979,
+    "max": 2026
+  },
+  "overallBySubject": [
+    {
+      "subject": "SCIENCE_TECH",
+      "count": 1923
+    },
+    {
+      "subject": "GEOGRAPHY",
+      "count": 1418
+    },
+    {
+      "subject": "POLITY",
+      "count": 1130
+    },
+    {
+      "subject": "ECONOMY",
+      "count": 1063
+    },
+    {
+      "subject": "GENERAL_STUDIES",
+      "count": 972
+    },
+    {
+      "subject": "MODERN_HISTORY",
+      "count": 791
+    },
+    {
+      "subject": "ANCIENT_MEDIEVAL",
+      "count": 600
+    },
+    {
+      "subject": "ENVIRONMENT",
+      "count": 469
+    },
+    {
+      "subject": "IR_MAPPING",
+      "count": 296
+    },
+    {
+      "subject": "ART_CULTURE",
+      "count": 263
+    }
+  ],
+  "cseEraTotals": {
+    "early": 4105,
+    "mid": 700,
+    "modern": 700
+  },
+  "cseEraTrends": [
+    {
+      "subject": "SCIENCE_TECH",
+      "totalCse": 1118,
+      "earlyCount": 954,
+      "earlyPct": 23,
+      "midCount": 84,
+      "midPct": 12,
+      "modernCount": 80,
+      "modernPct": 11
+    },
+    {
+      "subject": "GEOGRAPHY",
+      "totalCse": 943,
+      "earlyCount": 759,
+      "earlyPct": 18,
+      "midCount": 85,
+      "midPct": 12,
+      "modernCount": 99,
+      "modernPct": 14
+    },
+    {
+      "subject": "POLITY",
+      "totalCse": 601,
+      "earlyCount": 397,
+      "earlyPct": 10,
+      "midCount": 95,
+      "midPct": 14,
+      "modernCount": 109,
+      "modernPct": 16
+    },
+    {
+      "subject": "ECONOMY",
+      "totalCse": 790,
+      "earlyCount": 468,
+      "earlyPct": 11,
+      "midCount": 171,
+      "midPct": 24,
+      "modernCount": 151,
+      "modernPct": 22
+    },
+    {
+      "subject": "GENERAL_STUDIES",
+      "totalCse": 419,
+      "earlyCount": 348,
+      "earlyPct": 8,
+      "midCount": 26,
+      "midPct": 4,
+      "modernCount": 45,
+      "modernPct": 6
+    },
+    {
+      "subject": "MODERN_HISTORY",
+      "totalCse": 592,
+      "earlyCount": 499,
+      "earlyPct": 12,
+      "midCount": 52,
+      "midPct": 7,
+      "modernCount": 41,
+      "modernPct": 6
+    },
+    {
+      "subject": "ANCIENT_MEDIEVAL",
+      "totalCse": 390,
+      "earlyCount": 302,
+      "earlyPct": 7,
+      "midCount": 36,
+      "midPct": 5,
+      "modernCount": 52,
+      "modernPct": 7
+    },
+    {
+      "subject": "ENVIRONMENT",
+      "totalCse": 305,
+      "earlyCount": 133,
+      "earlyPct": 3,
+      "midCount": 101,
+      "midPct": 14,
+      "modernCount": 71,
+      "modernPct": 10
+    },
+    {
+      "subject": "IR_MAPPING",
+      "totalCse": 167,
+      "earlyCount": 116,
+      "earlyPct": 3,
+      "midCount": 23,
+      "midPct": 3,
+      "modernCount": 28,
+      "modernPct": 4
+    },
+    {
+      "subject": "ART_CULTURE",
+      "totalCse": 180,
+      "earlyCount": 129,
+      "earlyPct": 3,
+      "midCount": 27,
+      "midPct": 4,
+      "modernCount": 24,
+      "modernPct": 3
+    }
+  ],
+  "cseFormatTrends": [
+    {
+      "labelEn": "Single Statement Direct MCQ",
+      "labelHi": "एक-कथन प्रत्यक्ष MCQ",
+      "code": "SINGLE_STATEMENT",
+      "midN": 0,
+      "midPct": 0,
+      "modN": 0,
+      "modPct": 0
+    },
+    {
+      "labelEn": "Multi-Statement Code (1 & 2 only)",
+      "labelHi": "बहु-कथन कूट (केवल 1 और 2)",
+      "code": "MULTI_STATEMENT_CODE",
+      "midN": 337,
+      "midPct": 48,
+      "modN": 336,
+      "modPct": 48
+    },
+    {
+      "labelEn": "Count Logic (How many correct?)",
+      "labelHi": "संख्या-तर्क (कितने सही हैं?)",
+      "code": "HOW_MANY_COUNT",
+      "midN": 19,
+      "midPct": 3,
+      "modN": 94,
+      "modPct": 13
+    },
+    {
+      "labelEn": "Statement-I & Statement-II Causal",
+      "labelHi": "कथन-I एवं कथन-II कारण-प्रभाव",
+      "code": "STATEMENT_I_II_EXPLANATION",
+      "midN": 0,
+      "midPct": 0,
+      "modN": 45,
+      "modPct": 6
+    },
+    {
+      "labelEn": "Pair-Matching Table",
+      "labelHi": "युग्म-मिलान तालिका",
+      "code": "PAIR_MATCH_TABLE",
+      "midN": 34,
+      "midPct": 5,
+      "modN": 26,
+      "modPct": 4
+    }
+  ],
+  "cseYearByYear": [
+    {
+      "year": 2026,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 19,
+        "SCIENCE_TECH": 14,
+        "POLITY": 12,
+        "ENVIRONMENT": 10,
+        "IR_MAPPING": 10,
+        "ART_CULTURE": 9,
+        "GEOGRAPHY": 9,
+        "ANCIENT_MEDIEVAL": 7,
+        "MODERN_HISTORY": 5,
+        "GENERAL_STUDIES": 5
+      }
+    },
+    {
+      "year": 2025,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 19,
+        "POLITY": 19,
+        "GEOGRAPHY": 14,
+        "ENVIRONMENT": 12,
+        "SCIENCE_TECH": 12,
+        "MODERN_HISTORY": 9,
+        "ANCIENT_MEDIEVAL": 7,
+        "IR_MAPPING": 6,
+        "GENERAL_STUDIES": 2
+      }
+    },
+    {
+      "year": 2024,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 22,
+        "GEOGRAPHY": 20,
+        "POLITY": 17,
+        "SCIENCE_TECH": 11,
+        "GENERAL_STUDIES": 10,
+        "ENVIRONMENT": 6,
+        "ANCIENT_MEDIEVAL": 5,
+        "ART_CULTURE": 3,
+        "MODERN_HISTORY": 3,
+        "IR_MAPPING": 3
+      }
+    },
+    {
+      "year": 2023,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 24,
+        "GEOGRAPHY": 18,
+        "GENERAL_STUDIES": 18,
+        "POLITY": 15,
+        "ANCIENT_MEDIEVAL": 8,
+        "ENVIRONMENT": 6,
+        "SCIENCE_TECH": 5,
+        "ART_CULTURE": 3,
+        "MODERN_HISTORY": 2,
+        "IR_MAPPING": 1
+      }
+    },
+    {
+      "year": 2022,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 23,
+        "SCIENCE_TECH": 14,
+        "ENVIRONMENT": 12,
+        "GEOGRAPHY": 12,
+        "POLITY": 10,
+        "ANCIENT_MEDIEVAL": 8,
+        "IR_MAPPING": 7,
+        "GENERAL_STUDIES": 6,
+        "MODERN_HISTORY": 4,
+        "ART_CULTURE": 4
+      }
+    },
+    {
+      "year": 2021,
+      "total": 100,
+      "bySubject": {
+        "ENVIRONMENT": 18,
+        "POLITY": 18,
+        "ECONOMY": 16,
+        "GEOGRAPHY": 13,
+        "SCIENCE_TECH": 10,
+        "MODERN_HISTORY": 9,
+        "ANCIENT_MEDIEVAL": 7,
+        "ART_CULTURE": 5,
+        "GENERAL_STUDIES": 4
+      }
+    },
+    {
+      "year": 2020,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 28,
+        "POLITY": 18,
+        "SCIENCE_TECH": 14,
+        "GEOGRAPHY": 13,
+        "ANCIENT_MEDIEVAL": 10,
+        "MODERN_HISTORY": 9,
+        "ENVIRONMENT": 7,
+        "IR_MAPPING": 1
+      }
+    },
+    {
+      "year": 2019,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 27,
+        "SCIENCE_TECH": 14,
+        "ENVIRONMENT": 14,
+        "POLITY": 12,
+        "GEOGRAPHY": 10,
+        "GENERAL_STUDIES": 6,
+        "ANCIENT_MEDIEVAL": 5,
+        "ART_CULTURE": 5,
+        "MODERN_HISTORY": 5,
+        "IR_MAPPING": 2
+      }
+    },
+    {
+      "year": 2018,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 27,
+        "SCIENCE_TECH": 15,
+        "MODERN_HISTORY": 14,
+        "POLITY": 13,
+        "GEOGRAPHY": 10,
+        "ENVIRONMENT": 8,
+        "ART_CULTURE": 5,
+        "IR_MAPPING": 3,
+        "ANCIENT_MEDIEVAL": 3,
+        "GENERAL_STUDIES": 2
+      }
+    },
+    {
+      "year": 2017,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 28,
+        "POLITY": 22,
+        "ENVIRONMENT": 14,
+        "GEOGRAPHY": 7,
+        "MODERN_HISTORY": 7,
+        "SCIENCE_TECH": 7,
+        "IR_MAPPING": 6,
+        "ART_CULTURE": 4,
+        "ANCIENT_MEDIEVAL": 3,
+        "GENERAL_STUDIES": 2
+      }
+    },
+    {
+      "year": 2016,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 38,
+        "ENVIRONMENT": 18,
+        "SCIENCE_TECH": 11,
+        "ANCIENT_MEDIEVAL": 9,
+        "MODERN_HISTORY": 6,
+        "POLITY": 5,
+        "GEOGRAPHY": 4,
+        "GENERAL_STUDIES": 4,
+        "IR_MAPPING": 3,
+        "ART_CULTURE": 2
+      }
+    },
+    {
+      "year": 2015,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 21,
+        "GEOGRAPHY": 16,
+        "ENVIRONMENT": 15,
+        "POLITY": 14,
+        "MODERN_HISTORY": 9,
+        "SCIENCE_TECH": 8,
+        "GENERAL_STUDIES": 6,
+        "ANCIENT_MEDIEVAL": 5,
+        "IR_MAPPING": 5,
+        "ART_CULTURE": 1
+      }
+    },
+    {
+      "year": 2014,
+      "total": 100,
+      "bySubject": {
+        "ENVIRONMENT": 19,
+        "GEOGRAPHY": 19,
+        "SCIENCE_TECH": 13,
+        "POLITY": 12,
+        "ECONOMY": 11,
+        "ART_CULTURE": 6,
+        "GENERAL_STUDIES": 6,
+        "ANCIENT_MEDIEVAL": 5,
+        "MODERN_HISTORY": 5,
+        "IR_MAPPING": 4
+      }
+    },
+    {
+      "year": 2013,
+      "total": 100,
+      "bySubject": {
+        "GEOGRAPHY": 19,
+        "ECONOMY": 19,
+        "POLITY": 17,
+        "SCIENCE_TECH": 16,
+        "ENVIRONMENT": 13,
+        "ANCIENT_MEDIEVAL": 6,
+        "MODERN_HISTORY": 6,
+        "ART_CULTURE": 4
+      }
+    },
+    {
+      "year": 2012,
+      "total": 100,
+      "bySubject": {
+        "POLITY": 19,
+        "ENVIRONMENT": 19,
+        "ECONOMY": 16,
+        "SCIENCE_TECH": 14,
+        "GEOGRAPHY": 12,
+        "MODERN_HISTORY": 11,
+        "ANCIENT_MEDIEVAL": 6,
+        "ART_CULTURE": 3
+      }
+    },
+    {
+      "year": 2011,
+      "total": 100,
+      "bySubject": {
+        "ECONOMY": 24,
+        "SCIENCE_TECH": 19,
+        "GEOGRAPHY": 15,
+        "ENVIRONMENT": 15,
+        "POLITY": 10,
+        "MODERN_HISTORY": 9,
+        "ANCIENT_MEDIEVAL": 4,
+        "IR_MAPPING": 3,
+        "GENERAL_STUDIES": 1
+      }
+    },
+    {
+      "year": 2010,
+      "total": 150,
+      "bySubject": {
+        "ECONOMY": 35,
+        "GEOGRAPHY": 27,
+        "SCIENCE_TECH": 26,
+        "GENERAL_STUDIES": 24,
+        "MODERN_HISTORY": 13,
+        "ENVIRONMENT": 10,
+        "POLITY": 9,
+        "IR_MAPPING": 3,
+        "ANCIENT_MEDIEVAL": 2,
+        "ART_CULTURE": 1
+      }
+    },
+    {
+      "year": 2009,
+      "total": 150,
+      "bySubject": {
+        "GENERAL_STUDIES": 27,
+        "ECONOMY": 21,
+        "GEOGRAPHY": 19,
+        "SCIENCE_TECH": 17,
+        "IR_MAPPING": 16,
+        "ART_CULTURE": 15,
+        "POLITY": 13,
+        "MODERN_HISTORY": 12,
+        "ENVIRONMENT": 8,
+        "ANCIENT_MEDIEVAL": 2
+      }
+    },
+    {
+      "year": 2008,
+      "total": 147,
+      "bySubject": {
+        "SCIENCE_TECH": 35,
+        "GEOGRAPHY": 28,
+        "GENERAL_STUDIES": 24,
+        "ECONOMY": 14,
+        "MODERN_HISTORY": 13,
+        "POLITY": 11,
+        "ENVIRONMENT": 8,
+        "ART_CULTURE": 7,
+        "IR_MAPPING": 5,
+        "ANCIENT_MEDIEVAL": 2
+      }
+    },
+    {
+      "year": 2007,
+      "total": 144,
+      "bySubject": {
+        "SCIENCE_TECH": 34,
+        "GEOGRAPHY": 26,
+        "GENERAL_STUDIES": 23,
+        "IR_MAPPING": 15,
+        "MODERN_HISTORY": 13,
+        "POLITY": 11,
+        "ART_CULTURE": 9,
+        "ECONOMY": 9,
+        "ENVIRONMENT": 4
+      }
+    },
+    {
+      "year": 2006,
+      "total": 148,
+      "bySubject": {
+        "GENERAL_STUDIES": 33,
+        "GEOGRAPHY": 22,
+        "SCIENCE_TECH": 21,
+        "ECONOMY": 16,
+        "POLITY": 13,
+        "ART_CULTURE": 12,
+        "ANCIENT_MEDIEVAL": 12,
+        "MODERN_HISTORY": 9,
+        "IR_MAPPING": 7,
+        "ENVIRONMENT": 3
+      }
+    },
+    {
+      "year": 2005,
+      "total": 143,
+      "bySubject": {
+        "GEOGRAPHY": 35,
+        "GENERAL_STUDIES": 24,
+        "MODERN_HISTORY": 21,
+        "ECONOMY": 19,
+        "SCIENCE_TECH": 16,
+        "POLITY": 11,
+        "IR_MAPPING": 8,
+        "ENVIRONMENT": 5,
+        "ART_CULTURE": 3,
+        "ANCIENT_MEDIEVAL": 1
+      }
+    },
+    {
+      "year": 2004,
+      "total": 147,
+      "bySubject": {
+        "GEOGRAPHY": 30,
+        "GENERAL_STUDIES": 23,
+        "POLITY": 21,
+        "SCIENCE_TECH": 20,
+        "ECONOMY": 14,
+        "IR_MAPPING": 11,
+        "MODERN_HISTORY": 11,
+        "ANCIENT_MEDIEVAL": 8,
+        "ART_CULTURE": 6,
+        "ENVIRONMENT": 3
+      }
+    },
+    {
+      "year": 2003,
+      "total": 150,
+      "bySubject": {
+        "GEOGRAPHY": 26,
+        "ECONOMY": 24,
+        "SCIENCE_TECH": 24,
+        "POLITY": 20,
+        "GENERAL_STUDIES": 18,
+        "MODERN_HISTORY": 14,
+        "ANCIENT_MEDIEVAL": 13,
+        "ART_CULTURE": 4,
+        "IR_MAPPING": 4,
+        "ENVIRONMENT": 3
+      }
+    },
+    {
+      "year": 2002,
+      "total": 149,
+      "bySubject": {
+        "SCIENCE_TECH": 29,
+        "GEOGRAPHY": 26,
+        "ECONOMY": 22,
+        "GENERAL_STUDIES": 19,
+        "POLITY": 15,
+        "MODERN_HISTORY": 13,
+        "ANCIENT_MEDIEVAL": 10,
+        "IR_MAPPING": 7,
+        "ART_CULTURE": 4,
+        "ENVIRONMENT": 4
+      }
+    },
+    {
+      "year": 2001,
+      "total": 143,
+      "bySubject": {
+        "SCIENCE_TECH": 40,
+        "ECONOMY": 23,
+        "GEOGRAPHY": 23,
+        "GENERAL_STUDIES": 17,
+        "POLITY": 12,
+        "ANCIENT_MEDIEVAL": 11,
+        "MODERN_HISTORY": 9,
+        "ENVIRONMENT": 3,
+        "IR_MAPPING": 3,
+        "ART_CULTURE": 2
+      }
+    },
+    {
+      "year": 2000,
+      "total": 136,
+      "bySubject": {
+        "SCIENCE_TECH": 32,
+        "ECONOMY": 20,
+        "GEOGRAPHY": 19,
+        "GENERAL_STUDIES": 17,
+        "MODERN_HISTORY": 17,
+        "ANCIENT_MEDIEVAL": 12,
+        "POLITY": 10,
+        "ART_CULTURE": 5,
+        "ENVIRONMENT": 3,
+        "IR_MAPPING": 1
+      }
+    },
+    {
+      "year": 1999,
+      "total": 139,
+      "bySubject": {
+        "GEOGRAPHY": 29,
+        "SCIENCE_TECH": 23,
+        "ECONOMY": 23,
+        "MODERN_HISTORY": 18,
+        "GENERAL_STUDIES": 16,
+        "ANCIENT_MEDIEVAL": 13,
+        "POLITY": 7,
+        "ART_CULTURE": 6,
+        "ENVIRONMENT": 3,
+        "IR_MAPPING": 1
+      }
+    },
+    {
+      "year": 1998,
+      "total": 142,
+      "bySubject": {
+        "GEOGRAPHY": 27,
+        "SCIENCE_TECH": 26,
+        "ANCIENT_MEDIEVAL": 19,
+        "MODERN_HISTORY": 19,
+        "GENERAL_STUDIES": 18,
+        "ECONOMY": 16,
+        "IR_MAPPING": 6,
+        "ENVIRONMENT": 5,
+        "POLITY": 4,
+        "ART_CULTURE": 2
+      }
+    },
+    {
+      "year": 1997,
+      "total": 142,
+      "bySubject": {
+        "GEOGRAPHY": 34,
+        "SCIENCE_TECH": 28,
+        "ANCIENT_MEDIEVAL": 17,
+        "POLITY": 16,
+        "ECONOMY": 16,
+        "GENERAL_STUDIES": 15,
+        "MODERN_HISTORY": 10,
+        "IR_MAPPING": 3,
+        "ART_CULTURE": 2,
+        "ENVIRONMENT": 1
+      }
+    },
+    {
+      "year": 1996,
+      "total": 143,
+      "bySubject": {
+        "SCIENCE_TECH": 34,
+        "GEOGRAPHY": 23,
+        "MODERN_HISTORY": 21,
+        "GENERAL_STUDIES": 16,
+        "ECONOMY": 14,
+        "ANCIENT_MEDIEVAL": 12,
+        "POLITY": 10,
+        "ART_CULTURE": 8,
+        "ENVIRONMENT": 3,
+        "IR_MAPPING": 2
+      }
+    },
+    {
+      "year": 1995,
+      "total": 142,
+      "bySubject": {
+        "SCIENCE_TECH": 29,
+        "ECONOMY": 23,
+        "GEOGRAPHY": 22,
+        "GENERAL_STUDIES": 17,
+        "POLITY": 16,
+        "ANCIENT_MEDIEVAL": 14,
+        "MODERN_HISTORY": 12,
+        "ART_CULTURE": 4,
+        "IR_MAPPING": 3,
+        "ENVIRONMENT": 2
+      }
+    },
+    {
+      "year": 1994,
+      "total": 121,
+      "bySubject": {
+        "SCIENCE_TECH": 38,
+        "ANCIENT_MEDIEVAL": 16,
+        "GEOGRAPHY": 16,
+        "MODERN_HISTORY": 14,
+        "POLITY": 13,
+        "ECONOMY": 10,
+        "ART_CULTURE": 7,
+        "ENVIRONMENT": 4,
+        "IR_MAPPING": 3
+      }
+    },
+    {
+      "year": 1993,
+      "total": 109,
+      "bySubject": {
+        "SCIENCE_TECH": 29,
+        "GEOGRAPHY": 20,
+        "MODERN_HISTORY": 15,
+        "ECONOMY": 15,
+        "POLITY": 13,
+        "ANCIENT_MEDIEVAL": 10,
+        "ENVIRONMENT": 3,
+        "ART_CULTURE": 2,
+        "GENERAL_STUDIES": 1,
+        "IR_MAPPING": 1
+      }
+    },
+    {
+      "year": 1992,
+      "total": 84,
+      "bySubject": {
+        "GEOGRAPHY": 19,
+        "SCIENCE_TECH": 19,
+        "ANCIENT_MEDIEVAL": 13,
+        "ECONOMY": 11,
+        "POLITY": 8,
+        "MODERN_HISTORY": 7,
+        "ART_CULTURE": 4,
+        "ENVIRONMENT": 2,
+        "GENERAL_STUDIES": 1
+      }
+    },
+    {
+      "year": 1991,
+      "total": 116,
+      "bySubject": {
+        "GEOGRAPHY": 34,
+        "SCIENCE_TECH": 32,
+        "MODERN_HISTORY": 12,
+        "ANCIENT_MEDIEVAL": 10,
+        "POLITY": 10,
+        "ECONOMY": 9,
+        "ENVIRONMENT": 3,
+        "ART_CULTURE": 3,
+        "IR_MAPPING": 2,
+        "GENERAL_STUDIES": 1
+      }
+    },
+    {
+      "year": 1990,
+      "total": 86,
+      "bySubject": {
+        "SCIENCE_TECH": 25,
+        "GEOGRAPHY": 21,
+        "MODERN_HISTORY": 16,
+        "POLITY": 9,
+        "ANCIENT_MEDIEVAL": 8,
+        "ECONOMY": 3,
+        "IR_MAPPING": 1,
+        "ENVIRONMENT": 1,
+        "ART_CULTURE": 1,
+        "GENERAL_STUDIES": 1
+      }
+    },
+    {
+      "year": 1989,
+      "total": 70,
+      "bySubject": {
+        "SCIENCE_TECH": 25,
+        "MODERN_HISTORY": 13,
+        "POLITY": 12,
+        "ANCIENT_MEDIEVAL": 8,
+        "ECONOMY": 8,
+        "ART_CULTURE": 2,
+        "ENVIRONMENT": 1,
+        "GENERAL_STUDIES": 1
+      }
+    },
+    {
+      "year": 1988,
+      "total": 87,
+      "bySubject": {
+        "SCIENCE_TECH": 27,
+        "GEOGRAPHY": 19,
+        "MODERN_HISTORY": 15,
+        "ECONOMY": 8,
+        "ANCIENT_MEDIEVAL": 7,
+        "POLITY": 6,
+        "ENVIRONMENT": 2,
+        "IR_MAPPING": 2,
+        "ART_CULTURE": 1
+      }
+    },
+    {
+      "year": 1987,
+      "total": 125,
+      "bySubject": {
+        "GEOGRAPHY": 48,
+        "SCIENCE_TECH": 37,
+        "MODERN_HISTORY": 13,
+        "ECONOMY": 9,
+        "POLITY": 9,
+        "ANCIENT_MEDIEVAL": 6,
+        "ART_CULTURE": 2,
+        "ENVIRONMENT": 1
+      }
+    },
+    {
+      "year": 1986,
+      "total": 89,
+      "bySubject": {
+        "SCIENCE_TECH": 27,
+        "MODERN_HISTORY": 22,
+        "GEOGRAPHY": 18,
+        "POLITY": 9,
+        "ANCIENT_MEDIEVAL": 8,
+        "ECONOMY": 3,
+        "ENVIRONMENT": 1,
+        "ART_CULTURE": 1
+      }
+    },
+    {
+      "year": 1985,
+      "total": 69,
+      "bySubject": {
+        "SCIENCE_TECH": 26,
+        "MODERN_HISTORY": 16,
+        "POLITY": 11,
+        "ANCIENT_MEDIEVAL": 8,
+        "ECONOMY": 3,
+        "GENERAL_STUDIES": 2,
+        "ENVIRONMENT": 1,
+        "ART_CULTURE": 1,
+        "GEOGRAPHY": 1
+      }
+    },
+    {
+      "year": 1984,
+      "total": 84,
+      "bySubject": {
+        "SCIENCE_TECH": 29,
+        "GEOGRAPHY": 26,
+        "POLITY": 12,
+        "ECONOMY": 5,
+        "ANCIENT_MEDIEVAL": 5,
+        "ENVIRONMENT": 3,
+        "ART_CULTURE": 3,
+        "GENERAL_STUDIES": 1
+      }
+    },
+    {
+      "year": 1983,
+      "total": 97,
+      "bySubject": {
+        "MODERN_HISTORY": 38,
+        "SCIENCE_TECH": 26,
+        "GEOGRAPHY": 12,
+        "ANCIENT_MEDIEVAL": 11,
+        "ECONOMY": 5,
+        "ART_CULTURE": 4,
+        "POLITY": 1
+      }
+    },
+    {
+      "year": 1982,
+      "total": 93,
+      "bySubject": {
+        "SCIENCE_TECH": 35,
+        "GEOGRAPHY": 18,
+        "POLITY": 12,
+        "ECONOMY": 11,
+        "MODERN_HISTORY": 9,
+        "ANCIENT_MEDIEVAL": 7,
+        "ART_CULTURE": 1
+      }
+    },
+    {
+      "year": 1981,
+      "total": 74,
+      "bySubject": {
+        "SCIENCE_TECH": 37,
+        "GEOGRAPHY": 19,
+        "POLITY": 12,
+        "IR_MAPPING": 3,
+        "GENERAL_STUDIES": 2,
+        "ECONOMY": 1
+      }
+    },
+    {
+      "year": 1980,
+      "total": 118,
+      "bySubject": {
+        "MODERN_HISTORY": 34,
+        "SCIENCE_TECH": 27,
+        "ANCIENT_MEDIEVAL": 15,
+        "GEOGRAPHY": 15,
+        "POLITY": 12,
+        "ECONOMY": 6,
+        "ART_CULTURE": 3,
+        "ENVIRONMENT": 3,
+        "GENERAL_STUDIES": 2,
+        "IR_MAPPING": 1
+      }
+    },
+    {
+      "year": 1979,
+      "total": 168,
+      "bySubject": {
+        "SCIENCE_TECH": 48,
+        "MODERN_HISTORY": 30,
+        "GEOGRAPHY": 30,
+        "POLITY": 20,
+        "ANCIENT_MEDIEVAL": 12,
+        "ECONOMY": 12,
+        "ENVIRONMENT": 6,
+        "IR_MAPPING": 5,
+        "GENERAL_STUDIES": 4,
+        "ART_CULTURE": 1
+      }
+    }
+  ]
+}
