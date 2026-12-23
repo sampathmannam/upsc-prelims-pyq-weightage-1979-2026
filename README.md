@@ -2,6 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Interactive Report](https://img.shields.io/badge/Interactive_Report-pyqhelix.com-18335C)](https://pyqhelix.com/analysis/subject-weightage)
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/sampathmannam/upsc-prelims-pyq-weightage-1979-2026)
 [![Hindi Archive](https://img.shields.io/badge/Hindi_PYQs-8%2C925_Solved-0F766E)](https://pyqhelix.com/hi)
 
 Open-access empirical dataset covering **8,925 verified UPSC Prelims Previous Year Questions** across Civil Services (**CSE**: 5,505 questions, 1979–2026), **CDS**, **CAPF**, and **ESE**, published by **[PYQ Helix](https://pyqhelix.com/)**.
@@ -14,6 +15,7 @@ Open-access empirical dataset covering **8,925 verified UPSC Prelims Previous Ye
 - **UPSC प्रारंभिक PYQ हिंदी संग्रह (8,925 Solved Questions in Hindi):** [https://pyqhelix.com/hi](https://pyqhelix.com/hi)
 - **UPSC CSE 2026 Solved Paper & Mock:** [https://pyqhelix.com/pyq/cse/2026](https://pyqhelix.com/pyq/cse/2026) · [हिंदी में](https://pyqhelix.com/hi/pyq/cse/2026)
 - **Cross-Exam Precedent Radar (CDS/CAPF/ESE → CSE):** [https://pyqhelix.com/cross-exam](https://pyqhelix.com/cross-exam)
+- **Kaggle Dataset Mirror:** [https://www.kaggle.com/datasets/sampathmannam/upsc-prelims-pyq-weightage-1979-2026](https://www.kaggle.com/datasets/sampathmannam/upsc-prelims-pyq-weightage-1979-2026)
 
 ---
 
