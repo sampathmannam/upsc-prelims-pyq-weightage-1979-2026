@@ -1,5 +1,5 @@
 {
-  "title": "UPSC Prelims PYQ Subject Weightage & Trends (1979-2026)",
+  "title": "UPSC Prelims PYQ Subject Weightage (1979-2026)",
   "id": "sampathmannam/upsc-prelims-pyq-weightage-1979-2026",
   "licenses": [
     {
@@ -13,6 +13,6 @@
     "data visualization",
     "tabular"
   ],
-  "subtitle": "Empirical subject weightage & format shifts across 8,925 verified UPSC CSE, CDS, CAPF & ESE Prelims PYQs (1979\u20132026).",
+  "subtitle": "Subject weightage & format shifts across 8,925 UPSC Prelims PYQs (1979\u20132026)",
   "description": "Open-access CC-BY-4.0 dataset covering 8,925 verified UPSC Prelims Previous Year Questions (CSE 1979\u20132026, CDS, CAPF, ESE) compiled by PYQ Helix (https://pyqhelix.com/analysis/subject-weightage). Includes per-exam, per-year, per-subject counts and percentage shares plus structured era trends (1979\u20132012 vs 2013\u20132019 vs 2020\u20132026) and question-format shifts (Count-Logic, Statement-I/II). Full interactive English (https://pyqhelix.com/pyq) and Hindi (https://pyqhelix.com/hi) PYQ archives available free without login."
 }
