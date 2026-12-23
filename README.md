@@ -1,6 +1,7 @@
 # UPSC Prelims PYQ Subject Weightage & Era Trends Dataset (1979–2026)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25556649.svg)](https://doi.org/10.5281/zenodo.25556649)
 [![Interactive Report](https://img.shields.io/badge/Interactive_Report-pyqhelix.com-18335C)](https://pyqhelix.com/analysis/subject-weightage)
 [![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/sampathmannam/upsc-prelims-pyq-weightage-1979-2026)
 [![Hindi Archive](https://img.shields.io/badge/Hindi_PYQs-8%2C925_Solved-0F766E)](https://pyqhelix.com/hi)
@@ -16,6 +17,7 @@ Open-access empirical dataset covering **8,925 verified UPSC Prelims Previous Ye
 - **UPSC CSE 2026 Solved Paper & Mock:** [https://pyqhelix.com/pyq/cse/2026](https://pyqhelix.com/pyq/cse/2026) · [हिंदी में](https://pyqhelix.com/hi/pyq/cse/2026)
 - **Cross-Exam Precedent Radar (CDS/CAPF/ESE → CSE):** [https://pyqhelix.com/cross-exam](https://pyqhelix.com/cross-exam)
 - **Kaggle Dataset Mirror:** [https://www.kaggle.com/datasets/sampathmannam/upsc-prelims-pyq-weightage-1979-2026](https://www.kaggle.com/datasets/sampathmannam/upsc-prelims-pyq-weightage-1979-2026)
+- **Zenodo Permanent Archive (DOI):** [https://doi.org/10.5281/zenodo.25556649](https://doi.org/10.5281/zenodo.25556649) (`v1.2.0`: [https://zenodo.org/records/25556650](https://zenodo.org/records/25556650))
 
 ---
 
@@ -94,4 +96,4 @@ print(cse_modern.groupby("subject")["question_count"].sum().sort_values(ascendin
 
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. You are free to share, chart, remix, and publish analyses using this dataset with attribution:
 
-> PYQ Helix. *UPSC Prelims Subject-Wise PYQ Weightage & Era Trends Dataset (1979–2026)*. Available at: https://pyqhelix.com/analysis/subject-weightage
+> PYQ Helix. (2026). *UPSC Prelims Subject-Wise PYQ Weightage & Era Trends Dataset (1979–2026)* (Version v1.2.0). Zenodo. https://doi.org/10.5281/zenodo.25556649 · Interactive report: https://pyqhelix.com/analysis/subject-weightage
