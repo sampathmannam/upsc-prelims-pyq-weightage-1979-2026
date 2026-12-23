@@ -3,13 +3,13 @@ title: "UPSC Prelims PYQ Subject Weightage & Era Trends Dataset (1979–2026)"
 message: "If you use this dataset in articles, videos, notebooks, or research, please cite PYQ Helix."
 type: dataset
 authors:
-  - name: "PYQ Helix (Amaithi Labs)"
+  - name: "PYQ Helix"
     website: "https://pyqhelix.com/"
 url: "https://pyqhelix.com/analysis/subject-weightage"
 repository-code: "https://github.com/sampathmannam/upsc-prelims-pyq-weightage-1979-2026"
 license: CC-BY-4.0
-version: "1.1.0"
-date-released: "2026-12-18"
+version: "1.2.0"
+date-released: "2026-12-23"
 keywords:
   - upsc
   - upsc-prelims

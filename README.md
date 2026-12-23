@@ -92,4 +92,4 @@ print(cse_modern.groupby("subject")["question_count"].sum().sort_values(ascendin
 
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. You are free to share, chart, remix, and publish analyses using this dataset with attribution:
 
-> PYQ Helix (Amaithi Labs). *UPSC Prelims Subject-Wise PYQ Weightage & Era Trends Dataset (1979–2026)*. Available at: https://pyqhelix.com/analysis/subject-weightage
+> PYQ Helix. *UPSC Prelims Subject-Wise PYQ Weightage & Era Trends Dataset (1979–2026)*. Available at: https://pyqhelix.com/analysis/subject-weightage
